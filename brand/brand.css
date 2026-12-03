@@ -1,0 +1,22 @@
+/* Пион & Co — фирменный стиль (тёмная премиум-тема)
+   Импорт: <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+*/
+:root {
+  /* Цвета */
+  --bg: #191512;          /* основной фон */
+  --bg-soft: #221d19;     /* приподнятые поверхности */
+  --card: #26211d;        /* карточки */
+  --line: #3a332c;        /* линии и рамки */
+  --ink: #f0e9e0;         /* основной текст */
+  --ink-soft: #b8ac9e;    /* второстепенный текст */
+  --accent: #d4a24e;      /* золото — кнопки, акценты */
+  --accent-ink: #191512;  /* текст на золоте */
+
+  /* Шрифты */
+  --font-display: 'Playfair Display', serif;  /* заголовки */
+  --font-body: 'Manrope', system-ui, sans-serif; /* текст */
+
+  /* Форма */
+  --radius: 18px;
+  --shadow: 0 12px 32px rgba(0, 0, 0, .45);
+}
